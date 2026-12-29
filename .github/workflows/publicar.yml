@@ -1,0 +1,37 @@
+name: Publicar versión
+
+# Toma lo que quedó preparado en la rama "subida", revisa que haya llegado entero y lo publica
+# como la última versión. Solo arranca a mano, con el botón "Run workflow".
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: publicar
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Traer lo preparado
+        run: |
+          git clone -q --depth 1 --branch subida "https://x-access-token:$GH_TOKEN@github.com/$GH_REPO" subida ||
+            { echo "::error::No hay ninguna versión preparada para publicar"; exit 1; }
+      - name: Revisar
+        working-directory: subida
+        run: |
+          grep -qxE '0\.[0-9]+\.[0-9]+' VERSION
+          cat datos.bin.* > datos.bin
+          sha256sum --strict -c SUMAS
+      - name: Publicar
+        working-directory: subida
+        run: |
+          v=$(cat VERSION)
+          gh release create "v$v" --target main --latest --title "Alfa $v" \
+            --notes "Bajá **LaCuentaPorFavor-Launcher.exe** y abrilo: instala el juego y lo mantiene al día. Los otros archivos los usa el launcher." \
+            datos.bin ultima.json LaCuentaPorFavor-Launcher.exe
+          gh api -X DELETE "repos/$GH_REPO/git/refs/heads/subida"
