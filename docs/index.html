@@ -23,6 +23,14 @@
 </head>
 <body>
 
+<nav aria-label="Secciones">
+  <a href="#como-se-juega">Cómo se juega</a>
+  <a href="#personajes">Personajes</a>
+  <a href="#instalar">Instalar</a>
+  <a href="#preguntas">Preguntas</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
 <header>
   <picture>
     <source media="(max-width:700px)" srcset="img/portada-celu.webp" width="960" height="1440">
@@ -42,6 +50,28 @@
   </div>
 </section>
 
+<!-- TRÁILER: para ponerlo, escribir en data-video el nombre del archivo (por ejemplo "trailer.mp4", al lado de esta página)
+     o el código del video de YouTube (lo que va después de "v="). Vacío = cartel de "Muy pronto". -->
+<section class="tele" id="trailer" data-video="" aria-label="Tráiler">
+  <div class="aparato"><div class="pantalla">
+    <img src="img/tele.webp" width="1280" height="720" alt="">
+    <div class="cartel"><p><span>El tráiler,</span> <span>muy pronto</span></p></div>
+  </div></div>
+</section>
+
+<section class="pasos" id="como-se-juega">
+  <h2>Cómo se juega en 30 segundos</h2>
+  <ol>
+    <li><svg viewBox="0 0 300 200" role="img" aria-label="Un mono con un papelito en la frente que dice 42, señalado por una mano"><g transform="translate(118 116) scale(1.35)"><g fill="#e9b93a" stroke="#1d1a17" stroke-width="4"><circle cx="-52" cy="8" r="15"/><circle cx="52" cy="8" r="15"/><rect x="-50" y="-48" width="100" height="102" rx="30"/></g>
+<path d="M-38 6c0-14 14-18 38-10 24-8 38-4 38 10 0 26-14 42-38 42S-38 32-38 6z" fill="#f2cfa4"/><path d="M-32-44c-6-20 6-28 16-24 4-14 28-14 32 0 12-4 22 6 16 24z" fill="#fff8e6" stroke="#1d1a17" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#fff"><circle cx="-17" cy="9" r="9"/><circle cx="17" cy="9" r="9"/></g><g fill="#1d1a17"><circle cx="-17" cy="4" r="4.500"/><circle cx="17" cy="4" r="4.500"/><circle cx="-4" cy="20" r="2"/><circle cx="4" cy="20" r="2"/></g><path d="M-13 36c8-5 18-5 26 0" fill="none" stroke="#1d1a17" stroke-width="4" stroke-linecap="round"/><g transform="rotate(-4 0 -33)"><rect x="-34" y="-57" width="68" height="48" fill="#f3d978" stroke="#1d1a17" stroke-width="4"/><text x="0" y="-22.200000000000003" text-anchor="middle" font-family="Barlow" font-weight="600" font-size="30" fill="#262545">42</text></g></g><g transform="translate(204 104) scale(.92)"><path d="M104 14H66M104 62H66" stroke="#1d1a17" stroke-width="4"/><path d="M66 10h38v56H66z" fill="#861a17" stroke="#1d1a17" stroke-width="4"/><path d="M66 14C50 8 40 12 30 14H4c-10 0-10 16 0 16h24c-6 6-4 12 2 14-3 6 0 11 5 12 0 6 5 8 10 8h21z" fill="#fff8e6" stroke="#1d1a17" stroke-width="4" stroke-linejoin="round"/><path d="M30 44h16M35 56h12" stroke="#1d1a17" stroke-width="3.500" stroke-linecap="round"/></g></svg><h3>Te pegan un papelito</h3><p>Tiene un número o un famoso. Lo ven todos menos vos.</p></li>
+    <li><svg viewBox="0 0 300 200" role="img" aria-label="El mono pregunta si es más de 50 y alguien le contesta que ponele"><g transform="translate(66 132) scale(1)"><g fill="#e9b93a" stroke="#1d1a17" stroke-width="4"><circle cx="-52" cy="8" r="15"/><circle cx="52" cy="8" r="15"/><rect x="-50" y="-48" width="100" height="102" rx="30"/></g>
+<path d="M-38 6c0-14 14-18 38-10 24-8 38-4 38 10 0 26-14 42-38 42S-38 32-38 6z" fill="#f2cfa4"/><path d="M-32-44c-6-20 6-28 16-24 4-14 28-14 32 0 12-4 22 6 16 24z" fill="#fff8e6" stroke="#1d1a17" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#fff"><circle cx="-17" cy="9" r="9"/><circle cx="17" cy="9" r="9"/></g><g fill="#1d1a17"><circle cx="-17" cy="4" r="4.500"/><circle cx="17" cy="4" r="4.500"/><circle cx="-4" cy="20" r="2"/><circle cx="4" cy="20" r="2"/></g><ellipse cx="0" cy="35" rx="10" ry="8" fill="#7c1a10" stroke="#1d1a17" stroke-width="4"/><g transform="rotate(-4 0 -33)"><rect x="-34" y="-57" width="68" height="48" fill="#f3d978" stroke="#1d1a17" stroke-width="4"/><text x="0" y="-22.200000000000003" text-anchor="middle" font-family="Barlow" font-weight="600" font-size="30" fill="#262545">42</text></g></g><g font-family="Kalam" font-weight="700" fill="#262545"><path d="M122 18h156v56H168l-34 26 8-26h-20z" fill="#fff8e6" stroke="#1d1a17" stroke-width="4" stroke-linejoin="round"/><text x="200" y="54" text-anchor="middle" font-size="22">¿Más de 50?</text><path d="M160 116h118v60h-14l10 22-34-22h-80z" fill="#f3d978" stroke="#1d1a17" stroke-width="4" stroke-linejoin="round"/><text x="219" y="154" text-anchor="middle" font-size="24">Ponele</text></g></svg><h3>Preguntás</h3><p>En tu turno hacés una sola pregunta. Los demás contestan la verdad, o no.</p></li>
+    <li><svg viewBox="0 0 300 200" role="img" aria-label="Una explosión roja con el gorro del mono volando"><polygon points="268,104 213,117 252,151 196,141 209,185 167,154 150,198 133,154 91,185 104,141 48,151 87,117 32,104 87,91 48,57 104,67 91,23 133,54 150,10 167,54 209,23 196,67 252,57 213,91" fill="#a3211a" stroke="#1d1a17" stroke-width="4" stroke-linejoin="round"/><polygon points="238,104 202,118 221,145 182,140 177,171 150,148 123,171 118,140 79,145 98,118 62,104 98,90 79,63 118,68 123,37 150,60 177,37 182,68 221,63 202,90" fill="#e9b93a" stroke="#1d1a17" stroke-width="4" stroke-linejoin="round"/><text x="150" y="114" text-anchor="middle" font-family="Berkshire" font-size="31" fill="#861a17">¡Pum!</text><g transform="translate(226 44) rotate(28)"><path d="M-32 14c-6-20 6-28 16-24 4-14 28-14 32 0 12-4 22 6 16 24z" fill="#fff8e6" stroke="#1d1a17" stroke-width="4" stroke-linejoin="round"/></g><g transform="rotate(-22 66 46)"><rect x="32" y="22" width="68" height="48" fill="#f3d978" stroke="#1d1a17" stroke-width="4"/><text x="66" y="56.08" text-anchor="middle" font-family="Barlow" font-weight="600" font-size="28" fill="#262545">42</text></g><g fill="#a3211a"><circle cx="34" cy="150" r="7"/><circle cx="268" cy="158" r="9"/><circle cx="250" cy="182" r="5"/><circle cx="52" cy="176" r="5"/></g></svg><h3>Te la jugás</h3><p>Tenés dos intentos para decir qué dice el papelito. Si errás los dos, te explota la cabeza.</p></li>
+  </ol>
+</section>
+
 <section class="carta">
   <div class="marco"><div class="pizarron">
     <h2 class="tiza">Hoy hay</h2>
@@ -59,25 +89,55 @@
   </div></div>
 </section>
 
-<section class="pared" aria-label="Fotos del juego">
-  <figure class="a"><img loading="lazy" src="img/te-toca.webp" width="1400" height="788" alt="La mesa vista desde tu silla: cada uno tiene un número distinto en la frente y te están mirando"><figcaption>Te toca y no sabés nada</figcaption></figure>
-  <figure class="b"><img loading="lazy" src="img/infla.webp" width="1400" height="788" alt="Al mono se le infla la cabeza mientras los demás miran"><figcaption>Erró las dos</figcaption></figure>
-  <figure class="c"><img loading="lazy" src="img/ruleta.webp" width="1400" height="788" alt="El leopardo rosa apunta con un revólver a alguien de la mesa"><figcaption>La ruleta</figcaption></figure>
-  <figure class="d"><img loading="lazy" src="img/rata.webp" width="1400" height="788" alt="Una rata de traje violeta parada en la mesa con una valija llena de medias"><figcaption>A veces pasan a vender medias</figcaption></figure>
-  <figure class="e"><img loading="lazy" src="img/tortazo.webp" width="1400" height="788" alt="El oso con una torta estampada en la cara"><figcaption>Que los cumplas</figcaption></figure>
+<section class="pared" aria-label="Cómo es una noche">
+<div class="fila"><figure><img loading="lazy" src="img/te-toca.webp" width="1400" height="788" alt="La mesa vista desde tu silla: cada uno tiene un número distinto en la frente y te están mirando"><figcaption>Te toca y no sabés nada</figcaption></figure><div class="papelito"><h2>Se juega hablando</h2><p>Cada uno entra desde su compu y se sienta en una silla. La voz sale de la cabeza del que habla, así que al que tenés a la derecha lo escuchás de la derecha.</p><p>Podés susurrarle algo al de al lado, pero los demás ven que están tramando algo. Si no tenés micrófono, hay chat.</p></div></div>
+<div class="fila"><figure><img loading="lazy" src="img/infla.webp" width="1400" height="788" alt="Al mono se le infla la cabeza mientras los demás miran"><figcaption>Erró las dos</figcaption></figure><div class="papelito"><h2>Tenés dos intentos</h2><p>Cuando te animás, agarrás la hoja de tu anotador y todos ven que te la vas a jugar.</p><p>Si errás las dos veces, se te infla la cabeza y explota. Seguís la partida desde las cámaras del bar: escuchás todo y no podés decir nada.</p></div></div>
+<div class="fila"><figure><img loading="lazy" src="img/ruleta.webp" width="1400" height="788" alt="El leopardo rosa apunta con un revólver a alguien de la mesa"><figcaption>La ruleta</figcaption></figure><div class="papelito"><h2>En la ruleta vale todo</h2><p>Se ve cuántas balas son de verdad y cuántas de fogueo, pero no en qué orden entran. Apuntale a otro o apuntate vos.</p><p>Sobre la mesa hay fernet, sifón, facón, esposas y una moneda trucha. Todo sirve para zafar o para arruinar a alguien.</p></div></div>
+<div class="tira"><figure><img loading="lazy" src="img/mesa.webp" width="1400" height="788" alt="Todos los personajes sentados a la mesa redonda, vistos desde arriba"><figcaption>Mesa para ocho</figcaption></figure><figure><img loading="lazy" src="img/barman.webp" width="1400" height="788" alt="El barman, con máscara blanca y capucha negra, detrás de la barra"><figcaption>El del bar no habla</figcaption></figure><figure><img loading="lazy" src="img/tortazo.webp" width="1400" height="788" alt="El oso con una torta estampada en la cara"><figcaption>Que los cumplas</figcaption></figure><figure><img loading="lazy" src="img/pareja.webp" width="1400" height="788" alt="El gato vestido de mucama y la cebra de anteojos rosas, cada uno con su número"><figcaption>El 42 y el 8</figcaption></figure></div>
 </section>
 
-<section class="barra">
+<section class="sorteo">
+  <h2>Lo que te puede pasar en la mesa</h2>
+  <ul>
+    <li><img loading="lazy" src="img/naipe_cuenta.webp" width="240" height="360" alt=""><div><h3>La cuenta, por favor</h3><p>La carpetita anda dando vueltas por la mesa. El que la tiene al final pierde el turno.</p></div></li>
+    <li><img loading="lazy" src="img/naipe_platos.webp" width="240" height="360" alt=""><div><h3>A lavar los platos</h3><p>Te dejan la pila sucia adelante. Si te llega el turno y no terminaste de fregar, lo perdés.</p></div></li>
+    <li><img loading="lazy" src="img/naipe_silla.webp" width="240" height="360" alt=""><div><h3>La silla coja</h3><p>Hacé equilibrio. Si te caés, mirás un rato la partida desde el piso.</p></div></li>
+    <li><img loading="lazy" src="img/naipe_cumple.webp" width="240" height="360" alt=""><div><h3>Feliz cumpleaños</h3><p>Soplá las velitas de verdad, al micrófono. Si no llegás, la torta va a tu cara.</p></div></li>
+    <li><img loading="lazy" src="img/naipe_tinto.webp" width="240" height="360" alt=""><div><h3>Se le fue la mano con el tinto</h3><p>A uno le toca jugar en pedo.</p></div></li>
+    <li><img loading="lazy" src="img/naipe_ultimo.webp" width="240" height="360" alt=""><div><h3>El último paga</h3><p>Todos tienen que hacer el mismo gesto. El más lento se queda medio sordo.</p></div></li>
+    <li><img loading="lazy" src="img/naipe_modorra.webp" width="240" height="360" alt=""><div><h3>Modorra</h3><p>Se te cierran los ojos. Si te dejás ganar, roncás arriba de la mesa.</p></div></li>
+    <li><img loading="lazy" src="img/naipe_ardillas.webp" width="240" height="360" alt=""><div><h3>Voz de ardilla</h3><p>Todos hablan finito medio minuto. Nadie puede mentir en serio así.</p></div></li>
+  </ul>
+  <div class="fila"><figure><img loading="lazy" src="img/rata.webp" width="1400" height="788" alt="Una rata de traje violeta parada en la mesa con una valija llena de medias"><figcaption>A veces pasan a vender medias</figcaption></figure><div class="papelito"><h2>Y sin avisar</h2><p>Entra una rata a venderte medias y no se va hasta que le digas que no con la cabeza. Tres veces.</p><p>Se quema la parrilla y nadie ve nada hasta que soplen entre todos. Cae la policía y se lleva al que hable de más. A veces tiembla.</p></div></div>
+</section>
+
+<section class="barra" id="personajes">
   <h2>Los de siempre</h2>
   <ul>
-    <li><img loading="lazy" src="img/tano.webp" width="264" height="300" alt="Pingüino de sombrero y monóculo"><b>El Tano</b></li>
-    <li><img loading="lazy" src="img/don_mono.webp" width="264" height="300" alt="Mono amarillo vestido de carnicero"><b>Don Mario</b></li>
-    <li><img loading="lazy" src="img/beto.webp" width="264" height="300" alt="Gato siamés vestido de mucama"><b>Beto</b></li>
-    <li><img loading="lazy" src="img/trapstar.webp" width="264" height="300" alt="Cebra de cresta verde y anteojos rosas"><b>Jonathan Quilates</b></li>
-    <li><img loading="lazy" src="img/cacapoop.webp" width="264" height="300" alt="Leopardo rosa de traje rosa"><b>Cacho Glamour</b></li>
-    <li><img loading="lazy" src="img/gustavo.webp" width="264" height="300" alt="Sapo con gorrito de hélice"><b>Gustavo Chupete</b></li>
-    <li><img loading="lazy" src="img/tito.webp" width="264" height="300" alt="Oso con gorra roja para atrás"><b>Tito</b></li>
-    <li><img loading="lazy" src="img/coneja.webp" width="264" height="300" alt="Coneja emo de peluca negra y rosa"><b>Camila&#8209;chan</b></li>
+    <li class="oro"><div class="marca"><b>12</b><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#e9b93a" stroke="#1d1a17" stroke-width="3"/><circle cx="24" cy="24" r="12" fill="none" stroke="#a3211a" stroke-width="3"/><circle cx="24" cy="24" r="5" fill="#a3211a"/></svg></div>
+      <img loading="lazy" src="img/tano.webp" width="264" height="300" alt="Pingüino de sombrero y monóculo">
+      <h3>El Tano</h3><p>Jura que el tatarabuelo vino de Calabria con una valija y un secreto. Papeles no mostró nunca. Le dice <i>famiglia</i> a cualquiera que le pague el café y a Italia no fue jamás, porque le da miedo el avión.</p></li>
+    <li class="espada"><div class="marca"><b>1</b><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2l6 9v20H18V11z" fill="#8fb7cc" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/><path d="M11 31h26" stroke="#1d1a17" stroke-width="9" stroke-linecap="round"/><path d="M11 31h26" stroke="#e9b93a" stroke-width="4" stroke-linecap="round"/><path d="M20 35h8v10h-8z" fill="#a3211a" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/></svg></div>
+      <img loading="lazy" src="img/don_mono.webp" width="264" height="300" alt="Mono amarillo vestido de carnicero">
+      <h3>Don Mario</h3><p>Atiende la carnicería desde las cinco de la mañana y no duerme bien desde el Mundial 98. Te corta un kilo de nalga sin levantar la vista. Una vez dijo “buenas” y todavía se comenta en el barrio.</p></li>
+    <li class="copa"><div class="marca"><b>10</b><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 6h30c0 14-4 22-12 24v7h7v6H14v-6h7v-7C13 28 9 20 9 6z" fill="#e9b93a" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/><path d="M12 13h24" stroke="#a3211a" stroke-width="5"/></svg></div>
+      <img loading="lazy" src="img/beto.webp" width="264" height="300" alt="Gato siamés vestido de mucama">
+      <h3>Beto</h3><p>El femboy del barrio, y a mucha honra. Llega tarde, se queda con la mejor silla y en cinco minutos ya sabe los secretos de toda la mesa. Te dice “amor” y te destruye en la misma frase.</p></li>
+    <li class="oro"><div class="marca"><b>7</b><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="#e9b93a" stroke="#1d1a17" stroke-width="3"/><circle cx="24" cy="24" r="12" fill="none" stroke="#a3211a" stroke-width="3"/><circle cx="24" cy="24" r="5" fill="#a3211a"/></svg></div>
+      <img loading="lazy" src="img/trapstar.webp" width="264" height="300" alt="Cebra de cresta verde y anteojos rosas">
+      <h3>Jonathan Quilates</h3><p>Hace nueve años que está por pegarla. Tiene cuatro discos anunciados, ninguno subido y un productor que nadie conoce. No le preguntes cuántos oyentes tiene, porque te pone un tema.</p></li>
+    <li class="copa"><div class="marca"><b>11</b><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 6h30c0 14-4 22-12 24v7h7v6H14v-6h7v-7C13 28 9 20 9 6z" fill="#e9b93a" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/><path d="M12 13h24" stroke="#a3211a" stroke-width="5"/></svg></div>
+      <img loading="lazy" src="img/cacapoop.webp" width="264" height="300" alt="Leopardo rosa de traje rosa">
+      <h3>Cacho Glamour</h3><p>En el 82 un mozo le dijo que tenía pinta de galán y no se recuperó más. Canta en casamientos a los que no lo invitaron y firma servilletas que nadie le pidió. La rodilla le avisa cuando va a llover.</p></li>
+    <li class="basto"><div class="marca"><b>4</b><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M19 45l-5-25C11 9 17 3 24 3s13 6 10 17l-5 25z" fill="#b5722f" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/><path d="M14 18l-7-5M34 24l7-5" stroke="#1d1a17" stroke-width="8" stroke-linecap="round"/><path d="M15 18l-7-5M33 24l7-5" stroke="#3f8a4a" stroke-width="3.500" stroke-linecap="round"/><circle cx="24" cy="16" r="3.500" fill="#1d1a17"/></svg></div>
+      <img loading="lazy" src="img/gustavo.webp" width="264" height="300" alt="Sapo con gorrito de hélice">
+      <h3>Gustavo Chupete</h3><p>Toca todo, pregunta todo y se termina las sobras de la mesa de al lado. Se puede reír diez minutos de su propio eructo. Nadie sabe con quién vino, y cada noche alguien cree que vino con otro.</p></li>
+    <li class="copa"><div class="marca"><b>3</b><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 6h30c0 14-4 22-12 24v7h7v6H14v-6h7v-7C13 28 9 20 9 6z" fill="#e9b93a" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/><path d="M12 13h24" stroke="#a3211a" stroke-width="5"/></svg></div>
+      <img loading="lazy" src="img/tito.webp" width="264" height="300" alt="Oso con gorra roja para atrás">
+      <h3>Tito</h3><p>Se va a Mar del Plata todos los fines de semana, aunque llueva, y vuelve con alfajores para todos. Saluda al colectivero por el nombre. Nadie puede ser tan buena gente, y la mesa ya empezó a sospechar.</p></li>
+    <li class="espada"><div class="marca"><b>11</b><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2l6 9v20H18V11z" fill="#8fb7cc" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/><path d="M11 31h26" stroke="#1d1a17" stroke-width="9" stroke-linecap="round"/><path d="M11 31h26" stroke="#e9b93a" stroke-width="4" stroke-linecap="round"/><path d="M20 35h8v10h-8z" fill="#a3211a" stroke="#1d1a17" stroke-width="3" stroke-linejoin="round"/></svg></div>
+      <img loading="lazy" src="img/coneja.webp" width="264" height="300" alt="Coneja emo de peluca negra y rosa">
+      <h3>Camila&#8209;chan</h3><p>Tiene 27 años y está convencida de que es la protagonista de un animé. Ustedes serían los de relleno. Usa vincha con orejas de gato arriba de las de coneja, y cuando la aburrís, o sea siempre, mira a una cámara que no existe.</p></li>
   </ul>
 </section>
 
@@ -96,6 +156,32 @@
     <p>Va a salir un cartel azul que dice que protegió tu PC. Es porque el juego es casero y no está firmado por ninguna empresa.</p>
     <p>Tocá <u>Más información</u> y después <u>Ejecutar de todas formas</u>.</p>
     <p>Si el que se queja es el navegador, en la descarga elegí <u>Conservar</u>.</p>
+  </div>
+</section>
+<section class="preguntas" id="preguntas">
+  <div class="libro">
+    <h2>Preguntas típicas</h2>
+    <dl>
+      <div><dt>¿Cuántos podemos jugar?</dt><dd>De 2 a 8. Para El impostor hacen falta 3.</dd></div>
+      <div><dt>¿Hace falta micrófono?</dt><dd>No, pero es la mitad de la gracia. Si no tenés, apretá la Y y escribís en el chat.</dd></div>
+      <div><dt>¿Cómo nos sentamos juntos?</dt><dd>Uno toca Abrir una mesa y les pasa el código, que es tipo MESA&#8209;1234. El resto lo escribe y toca Sentarme.</dd></div>
+      <div><dt>¿Hay que hacerse una cuenta?</dt><dd>No. Ponés un nombre y entrás.</dd></div>
+      <div><dt>No me deja entrar a la mesa</dt><dd>Casi siempre es porque tienen versiones distintas. Cierren el juego, abran el launcher y toquen Actualizar. Si no encuentra la mesa, revisá el código. Si ya arrancó una ronda, entrás solo cuando termina.</dd></div>
+      <div><dt>¿Por qué avisa Windows?</dt><dd>Porque el programa no está firmado. <a href="#instalar">Acá arriba</a> está qué tocar.</dd></div>
+      <div><dt>¿Anda en Mac o en el celular?</dt><dd>No, solo en Windows.</dd></div>
+      <div><dt>¿Se pueden sacar los eventos?</dt><dd>Sí. El que abre la mesa elige cuáles pueden salir.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="tarjeta">
+    <h2>Contacto</h2>
+    <p>Si algo se rompió, si tenés una idea o si te explotó la cabeza y no fue justo, escribime.</p>
+    <dl>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/peluokaeri/" target="_blank" rel="noopener">@peluokaeri</a></dd></div>
+      <div><dt>Twitter</dt><dd><a href="https://x.com/peluokaeri" target="_blank" rel="noopener">@peluokaeri</a></dd></div>
+    </dl>
   </div>
 </section>
 </main>
@@ -124,6 +210,15 @@
       } catch (e) { if (e.name !== 'AbortError') aviso.textContent = link; }
     };
     document.querySelector('footer .boton').remove();
+  }
+  // Tráiler: aparece solo cuando data-video tiene algo.
+  const tele = document.getElementById('trailer'), video = tele.dataset.video.trim();
+  if (video) {
+    const archivo = /\.(mp4|webm)$/i.test(video), v = document.createElement(archivo ? 'video' : 'iframe');
+    if (archivo) { v.controls = true; v.preload = 'none'; v.playsInline = true; v.poster = 'img/tele.webp'; }
+    else { v.allow = 'fullscreen; encrypted-media; picture-in-picture'; v.allowFullscreen = true; v.title = 'Tráiler'; }
+    v.src = archivo ? video : 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(video);
+    tele.querySelector('.pantalla').replaceChildren(v);
   }
 }
 </script>
